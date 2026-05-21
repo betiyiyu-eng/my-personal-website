@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initinal-scale=1.0">
+    <title>Bethelihem's Wbsite</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+<link rel="stylesheet" type="text/css" href="style.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <a href="#" class="logo">Betty</a>
+            <div class="nav-links">
+                <a href="#home" class="nav-item">Home</a>
+                <a href="#about" class="nav-item">About</a>
+                <a href="#skills" class="nav-item"> Skills</a>
+                <a href="#projects" class="nav-item">Projects</a>
+                <a href="#passions" class="nav-item">Passions</a>
+                <a href="#contact" class="nav-item">Contact</a>
+            </div>
+        </nav>
+    </header>
+    <section class="home" id="home">
+        <div class="home-content" satin-content></div>
+        <div class="home-img">
+            <img src="beti-img.jpg">
+        </div>
+        <div class="home-content  satin-content hidden">
+            <h3>Hi My name is</h3>
+            <h1>Betty</h1>
+            <h3 class="hidden-text">And i'am <span id="typing-text"></span><span class="cursor">|</span></h3>
+            <p class="hidden-text">Information Technology student passionate about building 
+                next-generation web experiance,solving complex architectural puzzles,and bringing design
+                with clean execution.
+            </p>
+    
+        <div class="social-media">
+            <a href="https://www.facebook.com/beti,matiw" target="_blank"><i class="fa-brands fa-facebook"></i></a>
+            <a href="https://github.com/betiyiyu-engs" target="_blank"><i class="fa-brands fa-github"></i></a>
+            <a href="https://t.me/betimatiw" target="_blank"><i class="fa-brands fa-instagram"></i></a>
+            <a href="https://t.me/betimati0647" target="_blank"><i class="fa-brands fa-telegram"></i></a>
+        </div>
+        <a href="#about" class="btn-box">More About Me</a>
+        </div>
+    </section>
+    <div id="about" class="hidden-section">
+        <div class="container">
+            <div class="row">
+                <div class="about-col-1">
+                    <img src="beti-img.jpg" alt="Profile Picture">
+                </div>
+                <div class="about-col-2">
+                    <h1 class="sub-title">About Me</h1>
+                    <p class="moving-text">​"I am Betelihem, an Information Technology student at Wachemo University. Driven by curiosity, I love exploring new ideas and constantly expanding my knowledge.
+                         Beyond technology, I have a deep interest in psychology and spiritual books, which fuel my personal growth.
+                          In the tech world, I am dedicated to continuous learning, always striving to understand the latest innovations, especially emerging AI technologies.
+                           I am a calm, reflective, and self-confident individual who enjoys quiet environments. As I share my journey on this website, I look forward to sharing one year of valuable experiences with you."</p>
+                
+                    <div class="tab-titles">
+                        <p class="tab-links active-link" onclick="opentab('education', event)">Education</p>
+                        <p class="tab-links" onclick="opentab('personality', event)">Personality</p>
+                        <p class="tab-links" onclick="opentab('future', event)">Future</p>
+                    </div>
+                    <div class="tab-contents active-tab" id="education">
+                        <ul>
+                            <li><span>primery school</span><br>kebron primery school</li>
+                            <li><span>23-25 High school</span><br> Adamis termal acadamiy</li>
+                            <li><span>2026 - Present</span><br>BSc in Information Technology</li>
+                            <li><span>Wachemo University</span><br>Core courses in programming & networking</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="tab-contents" id="personality">
+                        <ul>
+                            <li><span>Name:</span><br>Bethelihem mathiwos</li>
+                            <li><span>Age:</span><br>22</li>
+                            <li><span> Address:</span><br>Ethiopia,Hossana</li>
+                            <li><span>Experiance:</span><br>one year</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="tab-contents" id="future">
+                        <ul>
+                            <li><span>writing</span><br>Aspring to become an author focused on psycholoy and spritual growth</li>
+                            <li><span>Full-Stack Developer</span><br>Aiming to master backend technologies</li>
+                            <li><span>Tech Entrepreneurship</span><br>Aiming to establish and run my own technology companies</li>
+                            <li><span>AI Integration</span><br>Exploring machine learning concepts</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <section class="skills" id="skills">
+        <h2 class="section-title">My Skills</h2>
+        
+        <div class="skills-wrapper">
+          
+          <div class="skills-statement-card">
+            <div class="quote-icon"><i class="fas fa-quote-left"></i></div>
+            <p class="main-statement-text">
+                ​"Within just a single year, I have built a strong expertise in web development and multiple programming languages, achieving an advanced skill level.
+                 Moving forward, I am eager to take on even greater challenges, with the opportunity to implement large-scale projects, complex websites, and cross-platform technologies."
+            </p>
+          </div>
+      
+          <div class="skills-container">
+      
+            <div class="skill-box">
+              <div class="skill-circle html-color">
+                <div class="circle-half left-side p50"></div>
+                <div class="circle-half right-side p30"></div>
+                <div class="skill-center">
+                  <i class="fab fa-html"></i>
+                  <span class="skill-value">60%</span>
+                </div>
+              </div>
+              <h4>HTML</h4>
+            </div>
+      
+            <div class="skill-box">
+              <div class="skill-circle css-color">
+                <div class="circle-half left-side p75"></div>
+                <div class="circle-half right-side p75"></div>
+                <div class="skill-center">
+                  <i class="fab fa-css3-alt"></i>
+                  <span class="skill-value">75%</span>
+                </div>
+              </div>
+              <h4>CSS</h4>
+            </div>
+      
+            <div class="skill-box">
+              <div class="skill-circle js-color">
+                <div class="circle-half left-side p50"></div>
+                <div class="circle-half right-side p50"></div>
+                <div class="skill-center">
+                  <i class="fab fa-js"></i>
+                  <span class="skill-value">50%</span>
+                </div>
+              </div>
+              <h4>JavaScript</h4>
+            </div>
+      
+            <div class="skill-box">
+              <div class="skill-circle db-color">
+                <div class="circle-half left-side p35"></div>
+                <div class="circle-half right-side p35"></div>
+                <div class="skill-center">
+                  <i class="fas fa-database"></i>
+                  <span class="skill-value">45%</span>
+                </div>
+              </div>
+              <h4>Database</h4>
+            </div>
+      
+            <div class="skill-box">
+              <div class="skill-circle batch-color">
+                <div class="circle-half left-side p50"></div>
+                <div class="circle-half right-side p50"></div>
+                <div class="skill-center">
+                  <i class="fas fa-terminal"></i>
+                  <span class="skill-value">60%</span>
+                </div>
+              </div>
+              <h4>Batch Script</h4>
+            </div>
+      
+            <div class="skill-box">
+              <div class="skill-circle cpp-color">
+                <div class="circle-half left-side p50"></div>
+                <div class="circle-half right-side p50"></div>
+                <div class="skill-center">
+                  <i class="fas fa-code"></i>
+                  <span class="skill-value">50%</span>
+                </div>
+              </div>
+              <h4>C++</h4>
+            </div>
+      
+          </div> 
+        </div>
+    </section>
+    <section class="projects" id="projects">
+        <h2 class="section-title">My Projects</h2>
+        
+        <div class="projects-grid">
+            
+            <a href="https://betiyiyu-eng.github.io/calcul-website/" target="_blank">
+                <div class="project-card">
+                 <div class="project-icon">🔢</div>
+                 <h3>Calculator</h3>
+                 <p class="moving-text">​"A simple HTML, CSS, and JavaScript application that easily solves different math calculations."</p>
+                 <span class="tech-stack">HTML / CSS / JS</span>
+                </div>
+            </a>
+    
+            <a href="https://github.com/betiyiyu-eng/TicTacToe-games/" target="_blank">
+                <div class="project-card">
+                 <div class="project-icon">☕</div>
+                 <h3>Java Project</h3>
+                  <p class="moving-text">
+                    An interactive, lightweight 2D game built entirely in Java using Swing and AWT libraries. 
+                    This project demonstrates core object-oriented programming (OOP) principles, event handling for real-time keyboard inputs, collision detection algorithms,
+                    and game loop mechanics using active timers to deliver a smooth and responsive user experience.
+                  </p>
+                   <span class="tech-stack">Java Library</span>
+                </div>
+            </a>
+    
+            <a href="https://github.com/betiyiyu-eng/bus-ticket-system.git" target="_blank">
+                <div class="project-card">
+                 <div class="project-icon">🎓</div>
+                 <h3>Bus ticket system</h3>
+                 
+                    <p class="moving-text">A lightweight Student Management System built using C++ that performs basic CRUD (Create, Read, Update, Delete) operations. </p>
+                 <span class="tech-stack">C++</span>
+                </div>
+            </a>
+    
+        </div>
+    </section>
+    <section id="passions" class="passions">
+        <h2 class="section-title">Beyond Coding: My World</h2>
+        <p class="section-subtitle">What drives my curiosity, shapes my thinking, and inspires my journey.</p>
+
+        <div class="passions-grid">
+            <div class="passion-card">
+                <h3>The Future & Innovation</h3>
+                <p class="passion-desc">
+                    I am deeply fascinated by where the world is heading. Thinking about future tech innovations, systems, and how technology can solve human problems fuels my long-term ambition to build impactful organizations and create meaningful tech solutions.
+                </p>
+                <div class="image-wrapper">
+                    <img src="images/drew-beamer-xU5Mqq0Chck-unsplash.jpg" alt="Future Technology Horizon" class="passion-img">
+                    <div class="img-caption">Visualizing endless tech horizons and future innovation.</div>
+                </div>
+            </div>
+            <div class="passion-card">
+                <h3>Psychology & Human Mind</h3>
+                <p class="passion-desc">
+                    Understanding how human minds work, behavioral patterns, and personal growth is a core interest of mine. Observing and researching psychological concepts not only helps me understand the world better but also inspires my dream of writing books in the future.
+                </p>
+                <div class="image-wrapper">
+                    <img src="images/hal-gatewood-OgvqXGL7XO4-unsplash (1).jpg" alt="Abstract Mind Concept" class="passion-img">
+                    <div class="img-caption">Exploring the deep, quiet, and reflective spaces of the human mind.</div>
+                </div>
+            </div>
+            <div class="passion-card">
+                <h3>The Serenity of Nature</h3>
+                <p class="passion-desc">
+                    Nature is where I find balance and clarity. As someone who appreciates quiet reflection, observing the natural world provides a peaceful environment that sparks creativity and grounds my thoughts, offering a calm escape from the digital world.
+                </p>
+                <div class="image-wrapper">
+                    <img src="images/eben-espinosa-CTFS9VRaQwo-unsplash.jpg" alt="Calm Forest and Nature path" class="passion-img">
+                    <div class="img-caption">Finding peace, inspiration, and clean perspectives in nature.</div>
+                </div>
+            </div>
+            <div class="passion-card">
+                <h3>The World of Books</h3>
+                <p class="passion-desc">
+                    Books are my gateway to learning and new ideas. Spending time researching fresh topics, reading deeply, and gaining knowledge is an essential part of who I am. It supports both my academic journey in IT and my personal growth as an aspiring author.
+                </p>
+                <div class="image-wrapper">
+                    <img src="images/olena-bohovyk-Ft_Wn-K5YH8-unsplash.jpg" alt="Open books in a quiet study space" class="passion-img">
+                    <div class="img-caption">Diving into pages that expand horizons and build knowledge.</div>
+                </div>
+            </div>
+           <div class="passion-card">
+             <h3>Information Techology</h3>
+           
+             <p class="passion-desc">Technology is more than just a field of study—it is a powerful tool for transformation. Diving into code, understanding system architectures, and exploring computer instructions allows me to build solutions that bridge human needs and digital efficiency.</p>
+                <div class="image-wrapper">
+                    <img src="images/fabio-oyXis2kALVg-unsplash.jpg" alt="Coding and tech background" class="passion-img">
+                    <div class="img-caption">Harnessing the power of computing to design intelligent systems.</div>
+                </div>
+            </div>
+
+            <div class="passion-card">
+                <h3>Business & Entrepreneurship</h3>
+                <p class="passion-desc">
+                    Innovation achieves its true potential when paired with a strong business vision. I am passionate about entrepreneurship and strategic planning, aiming to leverage technological advancements to launch and manage impactful ventures in the future.
+                </p>
+                <div class="image-wrapper">
+                    <img src="images/patrick-tomasso-nWvWBV0sv04-unsplash.jpg" alt="Business growth charts and strategy" class="passion-img">
+                    <div class="img-caption">Bridging technology and business strategy to create future enterprises.</div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+    <section class="contact" id="contact">
+        <div class="contact-container">
+            <div class="contact-text">
+                <h3>Contact<span>Me</span></h3>
+                <h4>Let's Work Together</h4>
+                <p class="moving-text">​"If you have any questions about the website, I am ready to answer them anytime. 
+                    Furthermore, I am fully open to receiving your feedback and suggestions."
+                </p>
+                <div class="contact-list">
+                    <ul>
+                        <li><i class="fas fa-envelope"></i>bman28611@gmail.com</li>
+                        <li><i class="fas fa-phone-alt"></i>+251991884779</li>
+                    </ul>
+                </div>
+                <div class="contact-icons">
+                    <a href="https://t.me/betimatiw" target="_blank"> <i class="fab fa-instagram"></i></a>
+                    <a href="https://t.me/betimati0647" target="_blank"><i class="fab fa-telegram"></i></a>
+                    <a href="https://www.facebook.com/beti,matiw" target="_blank"><i class="fab fa-facebook"></i></a>
+                </div>
+            </div>
+            <div class="contact-form">
+                <form id="contactForm" action="https://api.web3forms.com/submit" method="POST">
+                    <input type="hidden" name="access_key" value="885edaec-c3ca-4ce8-9323-51b4d8ab461e">
+                    <input type="text" name="name" placeholder="Enter your name" required> 
+                    <input type="email" name="email"  placeholder="example@gmail.com" required> 
+                    <input type="text" name="subject" placeholder="Enter your subject" required>
+                    <textarea name="comment" id="comment" cols="40" rows="10" placeholder="Enter your subject" required></textarea>
+                    <input type="submit" value="submit" class="send"> 
+                    <p id="formstatus" style="margin-top: 10px; font-weight: bold;"></p>
+
+
+                </form>
+            </div>
+        </div>
+    </section>
+    <footer class="footer">
+        <small class="message">Thanks for visiting and seen My personal website!</small>
+        <small class="copyright">&copy; Copyrignt 2026.ALL rightes reserved.</small>
+     <a href="#" class="top"><i class="fas fa-arrow-up"></i></a>
+     </footer>
+    <script src="https://code.jquery.com/jquery-3.7.0.min.js" integrity="sha256-2Pmvv0kuTBOenSvLm6bvfBSSHrUJ+3A7x6P5Ebd07/g=" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
+    <script src="https://unpkg.com/scrollreveal"></script>
+    <script src="script.js"></script>
+</body>
+</html>
